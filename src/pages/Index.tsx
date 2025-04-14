@@ -1,6 +1,7 @@
 
 import React from 'react';
 import { QuizProvider } from '@/contexts/QuizContext';
+import LoginScreen from '@/components/LoginScreen';
 import WelcomeScreen from '@/components/WelcomeScreen';
 import QuizScreen from '@/components/QuizScreen';
 import ResultsScreen from '@/components/ResultsScreen';
@@ -10,6 +11,8 @@ const QuizContent = () => {
   const { status } = useQuiz();
 
   switch (status) {
+    case 'login':
+      return <LoginScreen />;
     case 'welcome':
       return <WelcomeScreen />;
     case 'in-progress':
@@ -17,7 +20,7 @@ const QuizContent = () => {
     case 'results':
       return <ResultsScreen />;
     default:
-      return <WelcomeScreen />;
+      return <LoginScreen />;
   }
 };
 

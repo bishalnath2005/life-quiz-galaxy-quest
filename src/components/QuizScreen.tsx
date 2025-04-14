@@ -15,7 +15,7 @@ const QuizScreen: React.FC = () => {
           <span className="text-sm font-medium">Progress</span>
           <span className="text-sm font-medium">{currentQuestionIndex}/{questions.length}</span>
         </div>
-        <Progress value={progress} className="h-2 bg-quiz-primary/20" indicatorClassName="bg-quiz-primary" />
+        <Progress value={progress} className="h-2 bg-quiz-primary/20" />
       </div>
       
       <QuestionCard />
