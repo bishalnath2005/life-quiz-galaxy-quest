@@ -5,7 +5,7 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { useQuiz } from '@/contexts/QuizContext';
-import { BrainCircuit, Flask, Flower2, Leaf, Dna } from 'lucide-react';
+import { BrainCircuit, BeakerIcon, Flower2, Leaf, Dna } from 'lucide-react';
 
 const Logo = () => {
   return (
@@ -15,7 +15,7 @@ const Logo = () => {
         <div className="relative grid grid-cols-2 gap-1">
           <Flower2 className="h-8 w-8 text-quiz-primary" />
           <Leaf className="h-8 w-8 text-quiz-secondary" />
-          <Flask className="h-8 w-8 text-quiz-tertiary" />
+          <BeakerIcon className="h-8 w-8 text-quiz-tertiary" />
           <Dna className="h-8 w-8 text-quiz-primary" />
         </div>
       </div>
@@ -93,7 +93,7 @@ const LoginScreen: React.FC = () => {
           <Leaf className="h-6 w-6 text-quiz-secondary" />
         </div>
         <div className="flex items-center justify-center w-12 h-12 rounded-full bg-quiz-primary/10">
-          <Flask className="h-6 w-6 text-quiz-tertiary" />
+          <BeakerIcon className="h-6 w-6 text-quiz-tertiary" />
         </div>
         <div className="flex items-center justify-center w-12 h-12 rounded-full bg-quiz-primary/10">
           <Dna className="h-6 w-6 text-quiz-primary" />
