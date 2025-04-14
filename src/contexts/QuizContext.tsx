@@ -1,4 +1,3 @@
-
 import React, { createContext, useState, useContext, ReactNode } from 'react';
 import { quizQuestions } from '@/data/quizQuestions';
 
@@ -42,7 +41,6 @@ export const QuizProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
   };
 
   const startQuiz = () => {
-    // Get 10 random questions from the quiz data
     const shuffled = [...quizQuestions].sort(() => 0.5 - Math.random());
     setQuestions(shuffled.slice(0, 10));
     setCurrentQuestionIndex(0);
@@ -52,7 +50,8 @@ export const QuizProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
   };
 
   const restartQuiz = () => {
-    setStatus('welcome');
+    setStatus('login');
+    setUsername(null);
   };
 
   const selectAnswer = (index: number) => {
