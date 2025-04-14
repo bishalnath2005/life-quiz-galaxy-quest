@@ -2,13 +2,22 @@
 import React from 'react';
 import { Button } from '@/components/ui/button';
 import { useQuiz } from '@/contexts/QuizContext';
-import { Book, Brain, Microscope } from 'lucide-react';
+import { Book, Brain, Microscope, LogOut } from 'lucide-react';
 
 const WelcomeScreen: React.FC = () => {
-  const { startQuiz } = useQuiz();
+  const { startQuiz, restartQuiz } = useQuiz();
 
   return (
-    <div className="flex flex-col items-center justify-center max-w-3xl mx-auto p-6 quiz-card gap-8">
+    <div className="flex flex-col items-center justify-center max-w-3xl mx-auto p-6 quiz-card gap-8 relative">
+      <Button 
+        variant="ghost" 
+        size="icon" 
+        className="absolute top-4 right-4"
+        onClick={restartQuiz}
+      >
+        <LogOut className="h-6 w-6 text-muted-foreground" />
+      </Button>
+
       <h1 className="text-4xl font-bold text-quiz-primary mb-2">Taxonomy Quiz</h1>
       <p className="text-lg text-center mb-6">
         Test your knowledge of biological classification and taxonomy!
